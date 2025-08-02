@@ -1,0 +1,23 @@
+/* src/components/Header.css */
+.header {
+  background-color: white;
+  color: black;
+  padding: 20px;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  
+}
+
+.header nav a {
+  color: black;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.logo > img{
+    width: 120px;
+}
+.header > img{
+    margin-top: 20px;
+}
